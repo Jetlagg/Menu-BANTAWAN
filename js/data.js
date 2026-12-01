@@ -20,7 +20,7 @@ const MENU_CATEGORIES = [
   { id: "snacks", label: "อาหารทานเล่น", short: "ทานเล่น" },
   { id: "stirfry", label: "ผัด", short: "ผัด" },
   { id: "yumtumlarb", label: "ยำ - ตำ - ลาบ", short: "ยำ-ตำ-ลาบ" },
-  { id: "friedgrilled", label: "ทอด - ย่าง", short: "ทอด-ย่าง" },
+  { id: "friedgrilled", label: "คั่ว - ทอด - ย่าง", short: "คั่ว-ทอด-ย่าง" },
   { id: "soup", label: "ต้ม - แกง", short: "ต้ม-แกง" },
   { id: "salad", label: "สลัด - ผลไม้", short: "สลัด-ผลไม้" },
   { id: "rice", label: "ข้าว", short: "ข้าว" },
