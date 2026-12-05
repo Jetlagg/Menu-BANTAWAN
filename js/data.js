@@ -32,7 +32,7 @@ const MENU_ITEMS = [
   {
     id: "moo-hong",
     category: "recommended",
-    name: "ขาหมูบ้านตะวัน!",
+    name: "ขาหมูบ้านตะวัน",
     price: 400,
     img: "images/menu/moo-hong.png",
   },
